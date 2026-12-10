@@ -12,7 +12,7 @@ body {
     color: #303030;
 }
 
-
+/* ========== HEADER ========== */
 header {
     background-color: #303030;
     padding: 15px 40px;
@@ -33,24 +33,24 @@ header .lupa {
     cursor: pointer;
 }
 
-
+/* ========== HERO ========== */
 .hero {
     height: 600px;
-    background-image: url('../assets/images/bailarines.jpg');
+    background-image: url('../assets/images/background.png');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 
     display: flex;
-    flex-direction: column;          
-    justify-content: flex-end;     
-    align-items: flex-start;         
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;
 
     padding: 0 40px 60px;
 }
 
 .hero-content {
-    max-width: 500px;                
+    max-width: 500px;
     color: #ffffff;
 }
 
@@ -69,7 +69,7 @@ header .lupa {
 }
 
 .btn-register {
-    display: inline-block;          
+    display: inline-block;
     font-family: 'Oswald', sans-serif;
     font-size: 1rem;
     font-weight: 600;
