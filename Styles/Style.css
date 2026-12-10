@@ -11,3 +11,24 @@ body {
     background-color: #ffffff;
     color: #303030;
 }
+
+/* ========== HEADER / BARRA DE NAVEGACIÓN ========== */
+header {
+    background-color: #303030;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between; /* Logo a la izquierda, lupa a la derecha */
+    align-items: center;            /* Centrado vertical */
+}
+
+header .logo {
+    height: 40px;   /* Ajusta este valor según el tamaño real de tu logo */
+    width: auto;
+    display: block;
+}
+
+header .lupa {
+    height: 28px;   /* Tamaño controlado de la lupa */
+    width: auto;
+    cursor: pointer;
+}
